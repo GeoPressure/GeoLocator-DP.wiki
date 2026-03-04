@@ -58,31 +58,31 @@ z$metadata$description
 
 ## 1. Technical validation
 
-- [x] `validate_gldp()` passes with no errors
+✅ `validate_gldp()` passes with no errors
 
 ## 2. Visual sanity check
 
-- [x] Coverage plot looks plausible
-- [x] Rings and tags correctly associated
-- [x] Map trajectories geographically plausible
+✅ Coverage plot looks plausible
+✅ Rings and tags correctly associated
+✅ Map trajectories geographically plausible
 
 ## 3. Zenodo metadata
 
-- [x] `title` starts with **"GeoLocator Data Package:"**
-- [x] `id` is the concept DOI (not the versioned one)
-- [x] Zenodo metadata consistent with `datapackage.json`
-- [x] Contributors listed with roles when possible
-- [x] Publications linked via **Zenodo Related Identifiers**
+✅ `title` starts with **"GeoLocator Data Package:"**
+✅ `id` is the concept DOI (not the versioned one)
+✅ Zenodo metadata consistent with `datapackage.json`
+✅ Contributors listed with roles when possible
+✅ Publications linked via **Zenodo Related Identifiers**
 
 ## 4. GitHub repository
 
-- [x] GeoPressureTemplate repository link provided
-- [x] Zenodo badge present in GitHub README
-- [x] Zenodo description and GitHub README aligned
-- [x] GitHub `DESCRIPTION` file updated
-- [x] Final interim file updated if applicable
+✅ GeoPressureTemplate repository link provided
+✅ Zenodo badge present in GitHub README
+✅ Zenodo description and GitHub README aligned
+✅ GitHub `DESCRIPTION` file updated
+✅ Final interim file updated if applicable
 
 ## 5. Embargo and contact information
 
-- [x] Embargo duration justified
-- [ ] placeholder
+✅ Embargo duration justified
+❌
